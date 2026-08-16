@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Yuvraj Singh — Get in touch for collaborations, projects, or just to say hi." />
+  <meta name="author" content="Yuvraj Singh" />
+  <meta property="og:title"       content="Contact — Yuvraj Singh" />
+  <meta property="og:description" content="Reach out to Yuvraj Singh for collaborations and opportunities." />
+  <title>Contact — Yuvraj Singh</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/icons.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar" role="banner"></header>
+
+  <main id="main-content">
+
+    <!-- ==============================
+         CONTACT HEADER
+         ============================== -->
+    <section class="section" style="padding-top:calc(var(--navbar-height) + 60px);padding-bottom:48px;" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Let's Connect</span>
+          <h1 class="section-title" id="contact-title">Get In Touch</h1>
+          <p class="section-subtitle">
+            Have a project idea, question, or just want to say hi? I'd love to hear from you.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CONTACT GRID
+         ============================== -->
+    <section style="padding-bottom:var(--section-padding);" aria-label="Contact information and form">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- LEFT: Info -->
+          <div class="contact-info reveal-left">
+            <div>
+              <h2 class="contact-info-title">Let's Talk</h2>
+              <p class="contact-info-desc" id="contactDesc">
+                I'm currently open to new opportunities and interesting projects.
+                Whether you have a question, a project idea, or just want to say hello —
+                my inbox is always open.
+              </p>
+            </div>
+
+            <!-- Contact Links -->
+            <div class="contact-links" id="contactLinks">
+              <!-- Injected by JS -->
+            </div>
+
+            <!-- Social Icons -->
+            <div>
+              <p style="font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.1em;color:var(--text-muted);margin-bottom:12px;">
+                Find me on
+              </p>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;" id="contactSocial">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Form -->
+          <div class="contact-form-wrapper reveal-right">
+
+            <!-- Note about GitHub Pages -->
+            <div class="contact-form-note">
+              <span id="infoIcon" style="flex-shrink:0;margin-top:1px;"></span>
+              <span>
+                This portfolio is hosted on GitHub Pages, so the contact form uses your
+                <strong>email client</strong> instead of a backend server.
+                Clicking "Send Message" will open your email app with a pre-filled message.
+              </span>
+            </div>
+
+            <form id="contactForm" novalidate aria-label="Contact form">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contactName" class="form-label">Your Name <span style="color:var(--error);">*</span></label>
+                  <input
+                    type="text"
+                    id="contactName"
+                    name="name"
+                    class="form-input"
+                    placeholder="John Doe"
+                    required
+                    autocomplete="name"
+                    aria-required="true"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="contactEmail" class="form-label">Your Email <span style="color:var(--error);">*</span></label>
+                  <input
+                    type="email"
+                    id="contactEmail"
+                    name="email"
+                    class="form-input"
+                    placeholder="john@example.com"
+                    required
+                    autocomplete="email"
+                    aria-required="true"
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contactSubject" class="form-label">Subject <span style="color:var(--error);">*</span></label>
+                <input
+                  type="text"
+                  id="contactSubject"
+                  name="subject"
+                  class="form-input"
+                  placeholder="What's this about?"
+                  required
+                  aria-required="true"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="contactMessage" class="form-label">Message <span style="color:var(--error);">*</span></label>
+                <textarea
+                  id="contactMessage"
+                  name="message"
+                  class="form-textarea"
+                  placeholder="Tell me about your project or question..."
+                  rows="6"
+                  required
+                  aria-required="true"
+                ></textarea>
+              </div>
+
+              <!-- Form Error -->
+              <div id="formError" role="alert" aria-live="polite" style="display:none;color:var(--error);font-size:0.85rem;margin-bottom:14px;padding:10px 14px;background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.2);border-radius:var(--radius);">
+                Please fill in all required fields before sending.
+              </div>
+
+              <button type="submit" class="btn btn-primary w-full" style="justify-content:center;" id="contactSubmitBtn">
+                <span id="sendIcon"></span>
+                Send Message
+              </button>
+
+            </form>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         AVAILABILITY
+         ============================== -->
+    <section style="padding-bottom:var(--section-padding);">
+      <div class="container">
+        <div class="cta-section reveal" style="text-align:center;">
+          <div style="display:inline-flex;align-items:center;gap:8px;padding:8px 16px;background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.25);border-radius:var(--radius-full);font-size:0.82rem;font-weight:600;color:var(--success);margin-bottom:20px;">
+            <span style="width:8px;height:8px;border-radius:50%;background:var(--success);animation:pulse-dot 2s infinite;"></span>
+            <span id="availBadgeText">Currently available for opportunities</span>
+          </div>
+          <h2 class="section-title">Ready to start a project?</h2>
+          <p class="section-subtitle" style="margin-top:12px;">
+            Let's build something great together.
+          </p>
+          <div style="margin-top:28px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+            <a href="#" id="contactEmailBtn" class="btn btn-primary">
+              <span id="emailBtnIcon"></span>
+              Send me an Email
+            </a>
+            <a href="resume.html" class="btn btn-outline">View My Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer" role="contentinfo"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const data = window.portfolioData;
+      if (!data) return;
+
+      const p = data.personal;
+
+      // Icons
+      document.getElementById('infoIcon').innerHTML = getIcon('info', 16);
+      document.getElementById('sendIcon').innerHTML = getIcon('arrow', 16);
+      document.getElementById('emailBtnIcon').innerHTML = getIcon('email', 16);
+
+      // Contact email button
+      const emailBtn = document.getElementById('contactEmailBtn');
+      if (emailBtn && p.email) emailBtn.href = `mailto:${p.email}`;
+
+      // Availability badge
+      const availEl = document.getElementById('availBadgeText');
+      if (availEl) availEl.textContent = p.available ? 'Currently available for opportunities' : 'Not currently available';
+
+      // Contact Links
+      const contactLinks = document.getElementById('contactLinks');
+      if (contactLinks) {
+        const links = [
+          { icon: 'email', label: 'Email', value: p.email, href: `mailto:${p.email}` },
+          { icon: 'github', label: 'GitHub', value: p.github ? p.github.replace('https://', '') : null, href: p.github },
+          { icon: 'linkedin', label: 'LinkedIn', value: p.linkedin ? p.linkedin.replace('https://', '') : null, href: p.linkedin },
+          { icon: 'location', label: 'Location', value: p.location, href: null },
+        ].filter(l => l.value);
+
+        contactLinks.innerHTML = links.map(l => `
+          <div class="contact-link" ${l.href ? '' : ''}>
+            ${l.href
+              ? `<a href="${l.href}" ${l.href.startsWith('http') ? 'target="_blank" rel="noopener noreferrer"' : ''}
+                    style="display:flex;align-items:center;gap:14px;width:100%;text-decoration:none;">`
+              : `<div style="display:flex;align-items:center;gap:14px;width:100%;">`
+            }
+              <div class="contact-link-icon">${getIcon(l.icon, 18)}</div>
+              <div class="contact-link-text">
+                <p class="contact-link-label">${l.label}</p>
+                <p class="contact-link-value" style="word-break:break-all;">${l.value}</p>
+              </div>
+            ${l.href ? '</a>' : '</div>'}
+          </div>
+        `).join('');
+      }
+
+      // Social icons
+      const socialEl = document.getElementById('contactSocial');
+      if (socialEl) {
+        let html = '';
+        if (p.github)    html += `<a href="${p.github}"   target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="GitHub">${getIcon('github',19)}</a>`;
+        if (p.linkedin)  html += `<a href="${p.linkedin}" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="LinkedIn">${getIcon('linkedin',19)}</a>`;
+        if (p.instagram) html += `<a href="${p.instagram}" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Instagram">${getIcon('instagram',19)}</a>`;
+        if (p.youtube)   html += `<a href="${p.youtube}"  target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="YouTube">${getIcon('youtube',19)}</a>`;
+        socialEl.innerHTML = html;
+      }
+
+      // Contact Form (mailto-based)
+      const form = document.getElementById('contactForm');
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+
+          const name    = document.getElementById('contactName').value.trim();
+          const email   = document.getElementById('contactEmail').value.trim();
+          const subject = document.getElementById('contactSubject').value.trim();
+          const message = document.getElementById('contactMessage').value.trim();
+          const errorEl = document.getElementById('formError');
+
+          // Basic validation
+          if (!name || !email || !subject || !message) {
+            errorEl.style.display = 'block';
+            return;
+          }
+          errorEl.style.display = 'none';
+
+          // Build mailto link
+          const body = `Hi ${p.firstName || p.name.split(' ')[0]},\n\nMy name is ${name}.\n\n${message}\n\nBest regards,\n${name}\n${email}`;
+          const mailto = `mailto:${p.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+          window.location.href = mailto;
+
+          // Visual feedback
+          const btn = document.getElementById('contactSubmitBtn');
+          if (btn) {
+            btn.innerHTML = `${getIcon('check', 16)} Message Prepared!`;
+            btn.style.background = 'var(--success)';
+            setTimeout(() => {
+              btn.innerHTML = `${getIcon('arrow', 16)} Send Message`;
+              btn.style.background = '';
+            }, 3000);
+          }
+        });
+      }
+
+    });
+  </script>
+
+</body>
+</html>

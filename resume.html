@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Resume of Yuvraj Singh — IT Student, Web Developer. View education, skills, projects, and certifications." />
+  <meta name="author" content="Yuvraj Singh" />
+  <meta property="og:title"       content="Resume — Yuvraj Singh" />
+  <meta property="og:description" content="Professional resume of Yuvraj Singh — IT student and web developer." />
+  <title>Resume — Yuvraj Singh</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/icons.css" />
+
+  <style>
+    /* Print-specific inline additions */
+    @media print {
+      .resume-page-header, .section-label { display: none; }
+      .resume-grid { grid-template-columns: 1fr 2.5fr; }
+      * { color: #000 !important; background: #fff !important; border-color: #ccc !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar" role="banner"></header>
+
+  <main id="main-content">
+
+    <!-- ==============================
+         RESUME HEADER
+         ============================== -->
+    <section class="section resume-page-header" style="padding-top:calc(var(--navbar-height) + 60px);padding-bottom:40px;" aria-labelledby="resume-title">
+      <div class="container">
+
+        <div class="resume-header">
+          <span class="section-label">My Resume</span>
+          <h1 class="section-title" id="resume-title">Online Resume</h1>
+          <p class="section-subtitle" id="resumeSubtitle">
+            A summary of my education, skills, experience, and achievements.
+          </p>
+
+          <!-- Download bar -->
+          <div class="resume-download-bar">
+            <a href="#" id="resumeDownloadBtn" class="btn btn-primary" download>
+              <span id="downloadIconResume"></span>
+              Download PDF Resume
+            </a>
+            <button onclick="window.print()" class="btn btn-outline" aria-label="Print resume">
+              <span id="printIcon"></span>
+              Print
+            </button>
+          </div>
+
+          <!-- PDF Note -->
+          <p id="resumePDFNote" style="margin-top:14px;font-size:0.82rem;color:var(--text-muted);">
+            📄 Place your PDF resume at <code style="color:var(--accent);">assets/resume/Yuvraj-Singh-Resume.pdf</code> to enable the download button.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+         RESUME BODY
+         ============================== -->
+    <section style="padding-bottom:var(--section-padding);" aria-label="Resume content">
+      <div class="container">
+        <div class="resume-grid">
+
+          <!-- ===== SIDEBAR ===== -->
+          <aside class="resume-sidebar" aria-label="Contact and skills">
+
+            <!-- Contact Info -->
+            <div>
+              <h2 class="resume-section-title">Contact</h2>
+              <div style="display:flex;flex-direction:column;gap:10px;" id="resumeContact">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+
+            <!-- Skills by category -->
+            <div id="resumeSkillsSection">
+              <!-- Injected by JS -->
+            </div>
+
+            <!-- Certifications (short) -->
+            <div>
+              <h2 class="resume-section-title">Certifications</h2>
+              <div style="display:flex;flex-direction:column;gap:10px;" id="resumeCertsList">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+
+          </aside>
+
+          <!-- ===== MAIN ===== -->
+          <div class="resume-main">
+
+            <!-- Profile Summary -->
+            <div>
+              <h2 class="resume-section-title">Profile Summary</h2>
+              <p id="resumeSummary" style="color:var(--text-secondary);line-height:1.85;">
+                <!-- Injected by JS -->
+              </p>
+            </div>
+
+            <!-- Education -->
+            <div>
+              <h2 class="resume-section-title">Education</h2>
+              <div id="resumeEducation">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+
+            <!-- Experience -->
+            <div>
+              <h2 class="resume-section-title">Experience</h2>
+              <div id="resumeExperience">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+
+            <!-- Projects Highlight -->
+            <div>
+              <h2 class="resume-section-title">Projects</h2>
+              <div id="resumeProjects">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+
+            <!-- Achievements -->
+            <div>
+              <h2 class="resume-section-title">Achievements</h2>
+              <div class="achievements-list" id="resumeAchievements">
+                <!-- Injected by JS -->
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer" role="contentinfo"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const data = window.portfolioData;
+      if (!data) return;
+
+      const p = data.personal;
+
+      // Icons
+      const dlIcon = document.getElementById('downloadIconResume');
+      if (dlIcon) dlIcon.innerHTML = getIcon('download', 16);
+      const printIcon = document.getElementById('printIcon');
+      if (printIcon) printIcon.innerHTML = getIcon('external', 16);
+
+      // Download button
+      const dlBtn = document.getElementById('resumeDownloadBtn');
+      if (dlBtn && p.resumePDF) {
+        dlBtn.href = p.resumePDF;
+      }
+
+      // Subtitle
+      const subEl = document.getElementById('resumeSubtitle');
+      if (subEl) subEl.textContent = `${p.name} — ${p.role}`;
+
+      // Summary
+      const summaryEl = document.getElementById('resumeSummary');
+      if (summaryEl) summaryEl.textContent = p.intro;
+
+      // Contact
+      const contactEl = document.getElementById('resumeContact');
+      if (contactEl) {
+        const links = [
+          { icon: 'email',    label: p.email,    href: `mailto:${p.email}` },
+          { icon: 'location', label: p.location,  href: null },
+          { icon: 'github',   label: 'GitHub',   href: p.github },
+          { icon: 'linkedin', label: 'LinkedIn',  href: p.linkedin },
+        ].filter(l => l.label);
+
+        contactEl.innerHTML = links.map(l => `
+          <div style="display:flex;align-items:center;gap:10px;">
+            <span style="color:var(--accent);">${getIcon(l.icon, 15)}</span>
+            ${l.href
+              ? `<a href="${l.href}" target="_blank" rel="noopener noreferrer"
+                    style="font-size:0.88rem;color:var(--text-secondary);word-break:break-all;">${l.label}</a>`
+              : `<span style="font-size:0.88rem;color:var(--text-secondary);">${l.label}</span>`
+            }
+          </div>
+        `).join('');
+      }
+
+      // Skills by category
+      const skillsEl = document.getElementById('resumeSkillsSection');
+      if (skillsEl && data.skills) {
+        const labels = { frontend:'Frontend', backend:'Backend', tools:'Tools', ai:'AI & APIs', other:'Other' };
+        const allCategories = Object.entries(data.skills);
+
+        skillsEl.innerHTML = allCategories.map(([cat, items]) => `
+          <div style="margin-bottom:20px;">
+            <h2 class="resume-section-title">${labels[cat] || cat} Skills</h2>
+            ${items.map(skill => {
+              const pct = (skill.level / 5) * 100;
+              return `
+                <div class="resume-skill-item">
+                  <div class="resume-skill-header">
+                    <span>${skill.name}</span>
+                    <span style="color:var(--text-muted);">${['', 'Beginner','Basic','Intermediate','Proficient','Advanced'][skill.level]}</span>
+                  </div>
+                  <div class="resume-skill-bar">
+                    <div class="resume-skill-fill" data-width="${pct}%" style="width:0%"></div>
+                  </div>
+                </div>
+              `;
+            }).join('')}
+          </div>
+        `).join('');
+
+        // Trigger skill bar animation
+        SkillBarsAnimation.init();
+      }
+
+      // Certifications (short list in sidebar)
+      const certsEl = document.getElementById('resumeCertsList');
+      if (certsEl && data.certifications) {
+        certsEl.innerHTML = data.certifications.map(cert => `
+          <div style="padding:10px 0;border-bottom:1px solid var(--border);">
+            <p style="font-size:0.88rem;font-weight:600;color:var(--text-primary);margin-bottom:2px;">${cert.title}</p>
+            <p style="font-size:0.78rem;color:var(--accent);">${cert.issuer}</p>
+            <p style="font-size:0.75rem;color:var(--text-muted);">${cert.date}</p>
+          </div>
+        `).join('');
+      }
+
+      // Education
+      const eduEl = document.getElementById('resumeEducation');
+      if (eduEl && data.education) {
+        eduEl.innerHTML = data.education.map(edu => `
+          <div class="experience-card" style="margin-bottom:16px;">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-job-title">${edu.degree}</h3>
+                <p class="experience-company">${edu.institution}</p>
+              </div>
+              <div class="experience-meta">
+                <p class="experience-duration">${edu.duration}</p>
+                <span class="experience-type">${edu.status}</span>
+              </div>
+            </div>
+            <p class="experience-desc">${edu.description}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              ${edu.highlights.map(h => `<span class="tag">${h}</span>`).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Experience
+      const expEl = document.getElementById('resumeExperience');
+      if (expEl && data.experience) {
+        expEl.innerHTML = data.experience.map(exp => `
+          <div class="experience-card" style="margin-bottom:16px;">
+            <div class="experience-header">
+              <div>
+                <h3 class="experience-job-title">${exp.title}</h3>
+                <p class="experience-company">${exp.company}</p>
+              </div>
+              <div class="experience-meta">
+                <p class="experience-duration">${exp.duration}</p>
+                <span class="experience-type">${exp.type}</span>
+              </div>
+            </div>
+            <p class="experience-desc">${exp.description}</p>
+            <ul class="experience-list">
+              ${exp.responsibilities.map(r => `<li class="experience-list-item">${r}</li>`).join('')}
+            </ul>
+          </div>
+        `).join('');
+      }
+
+      // Projects (featured only)
+      const projEl = document.getElementById('resumeProjects');
+      if (projEl && data.projects) {
+        const featured = data.projects.filter(p => p.featured).slice(0, 4);
+        projEl.innerHTML = featured.map(proj => `
+          <div style="padding:14px 0;border-bottom:1px solid var(--border);">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap;margin-bottom:6px;">
+              <h3 style="font-size:0.98rem;font-weight:700;">${proj.title}</h3>
+              <div style="display:flex;gap:8px;">
+                ${proj.github && proj.github !== '#'
+                  ? `<a href="${proj.github}" target="_blank" rel="noopener noreferrer"
+                        style="font-size:0.78rem;color:var(--accent);display:flex;align-items:center;gap:4px;">
+                      ${getIcon('github',12)} GitHub
+                     </a>`
+                  : ''}
+                ${proj.demo && proj.demo !== '#'
+                  ? `<a href="${proj.demo}" target="_blank" rel="noopener noreferrer"
+                        style="font-size:0.78rem;color:var(--accent);display:flex;align-items:center;gap:4px;">
+                      ${getIcon('external',12)} Demo
+                     </a>`
+                  : ''}
+              </div>
+            </div>
+            <p style="font-size:0.88rem;color:var(--text-secondary);margin-bottom:8px;">${proj.shortDescription}</p>
+            <div style="display:flex;flex-wrap:wrap;gap:5px;">
+              ${proj.technologies.slice(0,5).map(t => `<span class="tag">${t}</span>`).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Achievements
+      const achEl = document.getElementById('resumeAchievements');
+      if (achEl && data.achievements) {
+        achEl.innerHTML = data.achievements.map(a => `
+          <div class="achievement-item">
+            <div class="achievement-icon">${getIcon('trophy', 16)}</div>
+            <p class="achievement-text">${a}</p>
+          </div>
+        `).join('');
+      }
+    });
+  </script>
+
+</body>
+</html>

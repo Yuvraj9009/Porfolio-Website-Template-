@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Project details — Yuvraj Singh portfolio." />
+  <meta name="author" content="Yuvraj Singh" />
+  <title>Project Details — Yuvraj Singh</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/icons.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar" role="banner"></header>
+
+  <main id="main-content">
+
+    <div class="container" style="padding-top:calc(var(--navbar-height) + 40px);padding-bottom:var(--section-padding);">
+
+      <!-- Back Button -->
+      <a href="projects.html" class="back-btn" aria-label="Back to projects">
+        <span id="backIcon"></span>
+        Back to Projects
+      </a>
+
+      <!-- Project Title (breadcrumb) -->
+      <p style="font-size:0.82rem;color:var(--text-muted);margin-bottom:32px;" id="projectDetailTitle">
+        Loading project...
+      </p>
+
+      <!-- Project Detail Grid -->
+      <div class="project-detail-grid">
+
+        <!-- Main Content -->
+        <div id="projectDetailMain">
+          <!-- Injected by projects.js -->
+          <div style="text-align:center;padding:80px 0;">
+            <div class="loader-logo" style="font-size:1.5rem;animation:pulse-scale 1.5s infinite;">&lt;/&gt;</div>
+            <p style="color:var(--text-muted);margin-top:16px;">Loading project details...</p>
+          </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside id="projectDetailSidebar" aria-label="Project information">
+          <!-- Injected by projects.js -->
+        </aside>
+
+      </div>
+
+      <!-- Navigation between projects -->
+      <div style="margin-top:60px;padding-top:40px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-wrap:gap;gap:12px;">
+        <a href="projects.html" class="btn btn-outline">
+          <span id="backIcon2"></span>
+          All Projects
+        </a>
+        <a href="contact.html" class="btn btn-primary">
+          Like what you see? Let's talk →
+        </a>
+      </div>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer" role="contentinfo"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const backIcon  = document.getElementById('backIcon');
+      const backIcon2 = document.getElementById('backIcon2');
+      if (backIcon)  backIcon.innerHTML  = getIcon('arrowLeft', 16);
+      if (backIcon2) backIcon2.innerHTML = getIcon('arrowLeft', 16);
+    });
+  </script>
+
+</body>
+</html>

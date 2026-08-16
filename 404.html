@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Page not found — Yuvraj Singh Portfolio" />
+  <title>404 — Page Not Found | Yuvraj Singh</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar" role="banner"></header>
+
+  <main>
+    <div class="not-found" role="main">
+      <div>
+        <div class="not-found-code" aria-label="Error 404">404</div>
+        <h1 class="not-found-title">Page Not Found</h1>
+        <p class="not-found-desc">
+          Looks like this page got lost in the void.<br />
+          Let's get you back on track.
+        </p>
+
+        <!-- Terminal Easter Egg -->
+        <div style="max-width:360px;margin:0 auto 36px;" aria-hidden="true">
+          <div class="terminal-card">
+            <div class="terminal-header">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot yellow"></span>
+              <span class="terminal-dot green"></span>
+              <span class="terminal-title">terminal — bash</span>
+            </div>
+            <div class="terminal-body" style="font-size:0.82rem;">
+              <div class="terminal-line">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">find /pages -name "*.html"</span>
+              </div>
+              <span class="terminal-output">Error: 404 — page not found</span>
+              <div class="terminal-line" style="margin-top:6px;">
+                <span class="terminal-prompt">$</span>
+                <span class="terminal-cmd">cd home</span>
+              </div>
+              <span class="terminal-output">Redirecting... <span class="terminal-cursor"></span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="not-found-actions">
+          <a href="index.html" class="btn btn-primary">
+            ← Back Home
+          </a>
+          <a href="projects.html" class="btn btn-outline">
+            View Projects
+          </a>
+          <a href="contact.html" class="btn btn-ghost">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer" role="contentinfo"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+
+</body>
+</html>

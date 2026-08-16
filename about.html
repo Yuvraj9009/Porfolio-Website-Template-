@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Yuvraj Singh — IT student, web developer, and AI enthusiast. My journey, education, and interests." />
+  <meta name="author" content="Yuvraj Singh" />
+  <meta property="og:title"       content="About — Yuvraj Singh" />
+  <meta property="og:description" content="Learn about my journey, education, and what drives me." />
+  <title>About — Yuvraj Singh</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/icons.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header id="navbar" class="navbar" role="banner"></header>
+
+  <main id="main-content">
+
+    <!-- ==============================
+         ABOUT HERO
+         ============================== -->
+    <section class="section" style="padding-top:calc(var(--navbar-height) + 60px);" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Get To Know Me</span>
+          <h1 class="section-title" id="about-title">About Me</h1>
+          <p class="section-subtitle" id="aboutSubtitle">
+            Passionate IT student building practical digital experiences.
+          </p>
+        </div>
+
+        <!-- Intro Card -->
+        <div class="card reveal" style="max-width:800px;margin:0 auto 60px;padding:36px;">
+          <div style="display:grid;grid-template-columns:auto 1fr;gap:32px;align-items:start;">
+            <div style="text-align:center;flex-shrink:0;">
+              <div style="width:100px;height:100px;border-radius:50%;background:linear-gradient(135deg,var(--bg-card),var(--bg-secondary));border:2px solid var(--border-accent);display:flex;align-items:center;justify-content:center;font-size:2.5rem;font-weight:800;background:var(--accent-subtle);color:var(--accent);margin:0 auto 12px;">
+                <span id="aboutInitials">YS</span>
+              </div>
+              <p style="font-size:0.82rem;color:var(--text-muted);" id="aboutLocation">📍 India</p>
+            </div>
+            <div>
+              <h2 style="margin-bottom:12px;font-size:1.4rem;" id="aboutName">Yuvraj Singh</h2>
+              <p style="font-size:0.9rem;color:var(--accent);font-weight:500;margin-bottom:14px;" id="aboutRole">
+                B.Sc. IT Student | Web Developer | AI Enthusiast
+              </p>
+              <p style="color:var(--text-secondary);line-height:1.85;" id="aboutIntro">
+                I'm a passionate IT student who enjoys building practical digital experiences,
+                exploring modern web technologies, and experimenting with AI-powered applications.
+                I'm continuously learning, building projects, and improving my technical skills.
+              </p>
+              <div style="display:flex;gap:10px;margin-top:20px;flex-wrap:wrap;" id="aboutSocial">
+                <!-- injected by JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==============================
+         MY JOURNEY (TIMELINE)
+         ============================== -->
+    <section class="section" style="padding-top:0;" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">How I Got Here</span>
+          <h2 class="section-title" id="journey-title">My Journey</h2>
+          <p class="section-subtitle">Key milestones that shaped who I am as a developer.</p>
+        </div>
+
+        <div style="max-width:680px;margin:0 auto;">
+          <div class="timeline" id="timelineContainer">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         EDUCATION
+         ============================== -->
+    <section class="section" style="padding-top:0;" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Academic Background</span>
+          <h2 class="section-title" id="education-title">Education</h2>
+        </div>
+        <div class="education-grid" id="educationGrid">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         SKILLS (DETAILED)
+         ============================== -->
+    <section class="section" style="padding-top:0;" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">What I Know</span>
+          <h2 class="section-title" id="skills-title">Technical Skills</h2>
+          <p class="section-subtitle">Technologies I've worked with and am continuing to learn.</p>
+        </div>
+        <div class="skills-grid stagger" id="skillsPreview">
+          <!-- Injected by projects.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         INTERESTS
+         ============================== -->
+    <section class="section" style="padding-top:0;" aria-labelledby="interests-title">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">What I Enjoy</span>
+          <h2 class="section-title" id="interests-title">Interests</h2>
+        </div>
+        <div class="interests-grid" id="interestsGrid">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CTA
+         ============================== -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="cta-section reveal">
+          <span class="section-label">Let's Talk</span>
+          <h2 class="section-title" style="margin-top:12px;">Want to work together?</h2>
+          <p class="section-subtitle">I'm always open to new opportunities, collaborations, and conversations.</p>
+          <div style="margin-top:32px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;">
+            <a href="contact.html" class="btn btn-primary">Contact Me →</a>
+            <a href="projects.html" class="btn btn-outline">See My Work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer" role="contentinfo"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/animations.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const data = window.portfolioData;
+      if (!data) return;
+
+      const p = data.personal;
+
+      // Personal info
+      if (document.getElementById('aboutInitials')) {
+        const parts = p.name.split(' ');
+        document.getElementById('aboutInitials').textContent = parts.map(n => n[0]).join('').slice(0,2).toUpperCase();
+      }
+      if (document.getElementById('aboutName'))     document.getElementById('aboutName').textContent = p.name;
+      if (document.getElementById('aboutRole'))     document.getElementById('aboutRole').textContent = p.role;
+      if (document.getElementById('aboutIntro'))    document.getElementById('aboutIntro').textContent = p.intro;
+      if (document.getElementById('aboutLocation')) document.getElementById('aboutLocation').textContent = `📍 ${p.location}`;
+      if (document.getElementById('aboutSubtitle')) document.getElementById('aboutSubtitle').textContent = p.shortIntro;
+
+      // Social links
+      const socialEl = document.getElementById('aboutSocial');
+      if (socialEl && p) {
+        let html = '';
+        if (p.github)   html += `<a href="${p.github}"   target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${getIcon('github',15)} GitHub</a>`;
+        if (p.linkedin) html += `<a href="${p.linkedin}" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">${getIcon('linkedin',15)} LinkedIn</a>`;
+        if (p.email)    html += `<a href="mailto:${p.email}" class="btn btn-outline btn-sm">${getIcon('email',15)} Email</a>`;
+        socialEl.innerHTML = html;
+      }
+
+      // Timeline
+      const timelineEl = document.getElementById('timelineContainer');
+      if (timelineEl && data.timeline) {
+        const iconMap = {
+          star: 'star', education: 'education', web: 'web',
+          code: 'code', ai: 'ai', rocket: 'rocket'
+        };
+        timelineEl.innerHTML = data.timeline.map((item, i) => `
+          <div class="timeline-item reveal" style="transition-delay:${i * 0.1}s;">
+            <div class="timeline-dot"></div>
+            <p class="timeline-year">${item.year}</p>
+            <h3 class="timeline-title">${item.title}</h3>
+            <p class="timeline-desc">${item.description}</p>
+          </div>
+        `).join('');
+      }
+
+      // Education
+      const eduEl = document.getElementById('educationGrid');
+      if (eduEl && data.education) {
+        eduEl.innerHTML = data.education.map(edu => `
+          <div class="education-card reveal">
+            <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:12px;flex-wrap:wrap;">
+              <div>
+                <h3 class="education-degree">${edu.degree}</h3>
+                <p class="education-institution">${edu.institution}</p>
+              </div>
+              <span class="badge ${edu.status === 'Ongoing' ? 'badge-success' : ''}"
+                    style="${edu.status !== 'Ongoing' ? 'background:var(--accent-subtle);color:var(--accent);border:1px solid var(--border-accent);' : ''}">
+                ${edu.status}
+              </span>
+            </div>
+            <div class="education-meta">
+              <span class="education-meta-item">${getIcon('calendar',13)} ${edu.duration}</span>
+              <span class="education-meta-item">${getIcon('location',13)} ${edu.location}</span>
+            </div>
+            <p class="education-desc">${edu.description}</p>
+            <div class="education-highlights">
+              ${edu.highlights.map(h => `<span class="tag">${h}</span>`).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+
+      // Interests
+      const interestsEl = document.getElementById('interestsGrid');
+      if (interestsEl && data.interests) {
+        interestsEl.innerHTML = data.interests.map(item => `
+          <div class="interest-card reveal">
+            <div class="interest-icon">${getIcon(item.icon || 'code', 20)}</div>
+            <p class="interest-name">${item.name}</p>
+          </div>
+        `).join('');
+      }
+    });
+  </script>
+
+</body>
+</html>
